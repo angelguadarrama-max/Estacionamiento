@@ -1,0 +1,11 @@
+Automovil;ABC123;Nissan;Versa;1
+Motocicleta;MOT456;Honda;CB190;2
+Automovil;XYZ789;Toyota;Corolla;3
+Automovil;FAL001;Ford;Focus
+Motocicleta;VAC002;;FZ25;4
+Camion;CAM003;Volvo;FH16;5
+Automovil;NUM004;Kia;Rio;seis
+Automovil;RAN005;Mazda;3;11
+Motocicleta;ABC123;Suzuki;GN125;7
+Automovil;OCU006;Chevrolet;Aveo;1
+Motocicleta;DEF321;Yamaha;R3;10
